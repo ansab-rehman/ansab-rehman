@@ -42,7 +42,7 @@ I build **AI products end to end**: the models and pipelines behind them, the AP
 
 ---
 
-### 🐍 Contribution snake
+### 👾 The aliens are eating my commits
 
 <p align="center">
   <picture>
