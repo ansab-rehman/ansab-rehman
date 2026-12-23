@@ -65,7 +65,7 @@ I build **AI products end to end**: the models and pipelines behind them, the AP
 </p>
 
 <p align="center">
-  <img alt="Contributions, current streak and longest streak" src="https://streak-stats.demolab.com/?user=ansab-rehman&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=F97316&currStreakLabel=38BDF8" />
+  <img alt="Contributions this year" src="https://raw.githubusercontent.com/ansab-rehman/ansab-rehman/output/total-contributions.svg" />
 </p>
 
 ---

@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Generate contribution snake and totals
 
 on:
   schedule:
@@ -21,6 +21,23 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Generate contributions total card
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LOGIN: ${{ github.repository_owner }}
+        run: |
+          YEAR=$(date -u +%Y)
+          FROM="${YEAR}-01-01T00:00:00Z"
+          TO=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+          TOTAL=$(gh api graphql -f query='query($login:String!,$from:DateTime!,$to:DateTime!){user(login:$login){contributionsCollection(from:$from,to:$to){contributionCalendar{totalContributions}}}}' -f login="$LOGIN" -f from="$FROM" -f to="$TO" --jq '.data.user.contributionsCollection.contributionCalendar.totalContributions')
+          mkdir -p dist
+          printf '%s\n' '<svg xmlns="http://www.w3.org/2000/svg" width="495" height="120" viewBox="0 0 495 120">' \
+            '<rect width="495" height="120" rx="12" fill="#0D1117"/>' \
+            '<text x="247" y="48" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" fill="#8B949E">Contributions in '"$YEAR"'</text>' \
+            "<text x=\"247\" y=\"92\" text-anchor=\"middle\" font-family=\"Segoe UI,Helvetica,Arial,sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#A78BFA\">${TOTAL}</text>" \
+            '</svg>' > dist/total-contributions.svg
+          cat dist/total-contributions.svg
 
       - name: Publish to output branch
         uses: crazy-max/ghaction-github-pages@v4
