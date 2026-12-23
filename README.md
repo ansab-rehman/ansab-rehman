@@ -62,14 +62,6 @@ I build **AI products end to end**: the models and pipelines behind them, the AP
 
 ---
 
-### 📊 Contributions & streak
-
-<p align="center">
-  <img alt="Contributions, current streak and longest streak" src="https://streak-stats.demolab.com/?user=ansab-rehman&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=F97316&currStreakLabel=38BDF8" />
-</p>
-
----
-
 ### 💬 Ask me about
 
 <p align="center">
