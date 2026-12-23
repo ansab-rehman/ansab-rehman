@@ -4,11 +4,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=6,12,20&section=header" width="60%" alt="divider" />
 
-<p>
-  <a href="https://my-portfolio-nine-lilac-t2getyqgo5.vercel.app/"><img src="https://img.shields.io/badge/🌐_Portfolio-7C3AED?style=for-the-badge" /></a>
-  <a href="https://instagram.com/ansabscribe"><img src="https://img.shields.io/badge/📸_Instagram-E4405F?style=for-the-badge" /></a>
-</p>
-
 </div>
 
 ---
