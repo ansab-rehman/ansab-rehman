@@ -7,7 +7,6 @@
 <p>
   <a href="https://my-portfolio-nine-lilac-t2getyqgo5.vercel.app/"><img src="https://img.shields.io/badge/🌐_Portfolio-7C3AED?style=for-the-badge" /></a>
   <a href="https://instagram.com/ansabscribe"><img src="https://img.shields.io/badge/📸_Instagram-E4405F?style=for-the-badge" /></a>
-  <a href="https://twitter.com/ansabrehman1"><img src="https://img.shields.io/badge/𝕏_Twitter-000000?style=for-the-badge" /></a>
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=ansab-rehman&label=Profile+views&color=7C3AED&style=flat-square" alt="profile views" />
@@ -34,10 +33,12 @@ I build **AI products end to end**: the models and pipelines behind them, the AP
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
   <img src="https://img.shields.io/badge/RAG-7C3AED?style=flat-square" />
-  <img src="https://img.shields.io/badge/LanceDB-0EA5E9?style=flat-square" />
   <img src="https://img.shields.io/badge/Agents-F97316?style=flat-square" />
   <img src="https://img.shields.io/badge/Human--in--the--loop-10B981?style=flat-square" />
   <img src="https://img.shields.io/badge/Evals-EAB308?style=flat-square" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
 </p>
 
 ### 🛠️ Full stack
@@ -55,7 +56,7 @@ I build **AI products end to end**: the models and pipelines behind them, the AP
 | **Rafiq Desktop** | Governed AI workspace for finance, investment and governance work: one AI colleague with specialist depth, file-first memory and draft-only autonomy. | 🔒 Private | ⭐ Flagship, best work I've built |
 | **Rafiq Cloud** | Cloud companion to Rafiq Desktop (early stage). | 🔒 Private | Part of the Rafiq platform |
 | **MemogentAI: FiscalFlow UI** | React + Tauri desktop client: upload Excel databooks, watch the AI pipeline stream live, approve or edit at human checkpoints, export reports. | [Repo →](https://github.com/FiscalFlowHQ/fiscalflow-ui) | Live AI pipeline with human checkpoints |
-| **MemogentAI: FiscalFlow API** | AI due-diligence backend: Excel auditor, table extraction, LanceDB hybrid RAG store and LangGraph report generation, served by FastAPI. | [Repo →](https://github.com/FiscalFlowHQ/fiscalflow-api) | LangGraph multi-section report generation |
+| **MemogentAI: FiscalFlow API** | AI due-diligence backend: Excel auditor, table extraction, hybrid RAG store and LangGraph report generation, served by FastAPI. | [Repo →](https://github.com/FiscalFlowHQ/fiscalflow-api) | LangGraph multi-section report generation |
 | **buyer-analytics** | LAAM full-stack assessment: buyer-behaviour analytics dashboard (Django + React Vite). | [Repo →](https://github.com/ansab-rehman/buyer-analytics) | Django + React analytics dashboard |
 | **spelldown-helper** | Unofficial Mac helper that reads Plato's Spelldown boards through the camera and suggests words. | [Repo →](https://github.com/ansab-rehman/spelldown-helper) | SwiftUI, no network, no LLM |
 
@@ -85,7 +86,6 @@ I build **AI products end to end**: the models and pipelines behind them, the AP
 <p align="center">
   <a href="https://my-portfolio-nine-lilac-t2getyqgo5.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge" /></a>
   <a href="https://instagram.com/ansabscribe"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge" /></a>
-  <a href="https://twitter.com/ansabrehman1"><img src="https://img.shields.io/badge/X-@ansabrehman1-000000?style=for-the-badge" /></a>
 </p>
 
 <div align="center">
