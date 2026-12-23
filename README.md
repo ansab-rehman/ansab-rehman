@@ -47,7 +47,10 @@ Specialized in **RAG**, LLM integration, prompt engineering, vector search and *
 ### 👾 The aliens are eating my commits
 
 <p align="center">
-  <img alt="Random contribution graph with a snake eating every commit" src="assets/snake.svg" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ansab-rehman/ansab-rehman/main/assets/snake-dark.svg" />
+    <img alt="Random contribution graph with a snake eating every commit" src="https://raw.githubusercontent.com/ansab-rehman/ansab-rehman/main/assets/snake.svg" />
+  </picture>
 </p>
 
 ---
