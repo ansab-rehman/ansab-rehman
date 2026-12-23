@@ -62,17 +62,6 @@ I build **AI products end to end**: the models and pipelines behind them, the AP
 
 ---
 
-### 📊 Git at a glance
-
-<p align="center">
-  <img height="170" alt="Ansab's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ansab-rehman&show_icons=true&show=prs_merged,prs_merged_percentage,reviews&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=38BDF8&text_color=C9D1D9" />
-  <img height="170" alt="Ansab's top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ansab-rehman&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&text_color=C9D1D9" />
-</p>
-
-<p align="center"><sub>🔀 Most of my GitHub activity is pull requests, and I contribute across three organisations.</sub></p>
-
----
-
 ### 💬 Ask me about
 
 <p align="center">
