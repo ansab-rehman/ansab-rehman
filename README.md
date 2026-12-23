@@ -10,10 +10,16 @@
 
 ### 🧠 Who I am
 
-I build **AI products end to end**: the models and pipelines behind them, the APIs that serve them, and the desktop and web interfaces people actually use. Based in **Lahore, Pakistan 🇵🇰**.
+**Full Stack AI Engineer** with **5+ years** building scalable web applications and production LLM-powered systems, based in **Lahore, Pakistan 🇵🇰**.
+
+Specialized in **RAG**, LLM integration, prompt engineering, vector search and **AI agents** with LangChain and LangGraph, backed by strong Python/Django, FastAPI, Angular and React engineering. I ship AI features that cut manual effort, lower LLM costs and improve platform performance, reliability and test coverage.
 
 | | |
 |---|---|
+| 🎯 **Currently** | Shipping agentic AI for finance and governance work |
+| 🧩 **Focus** | RAG, agents, evaluation and human-in-the-loop workflows |
+
+---|---|
 | 🤖 **Full Stack AI Engineer** | From the LLM pipeline to the React/Tauri front end |
 | 🧩 **AI Engineer** | Agents, retrieval (RAG), evaluation and human-in-the-loop workflows |
 | 🎯 **Currently** | Shipping agentic AI for finance and governance work |
