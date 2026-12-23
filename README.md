@@ -55,17 +55,13 @@ I build **AI products end to end**: the models and pipelines behind them, the AP
 
 ---
 
-### 📊 Contributions & streak
+### 🐍 Contribution snake
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ansab-rehman/ansab-rehman/output/github-contribution-grid-snake-dark.svg" />
-    <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/ansab-rehman/ansab-rehman/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg" />
+    <img alt="Random contribution graph with a snake eating every commit" src="assets/snake.svg" />
   </picture>
-</p>
-
-<p align="center">
-  <img alt="Contributions this year" src="https://raw.githubusercontent.com/ansab-rehman/ansab-rehman/output/total-contributions.svg" />
 </p>
 
 ---
