@@ -9,8 +9,6 @@
   <a href="https://instagram.com/ansabscribe"><img src="https://img.shields.io/badge/📸_Instagram-E4405F?style=for-the-badge" /></a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=ansab-rehman&label=Profile+views&color=7C3AED&style=flat-square" alt="profile views" />
-
 </div>
 
 ---
