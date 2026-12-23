@@ -14,9 +14,8 @@
 
 Specialized in **RAG**, LLM integration, prompt engineering, vector search and **AI agents** with LangChain and LangGraph, backed by strong Python/Django, FastAPI, Angular and React engineering. I ship AI features that cut manual effort, lower LLM costs and improve platform performance, reliability and test coverage.
 
-| | |
-|---|---|
 | 🤖 **Full Stack AI Engineer** | From the LLM pipeline to the React/Tauri front end |
+|---|---|
 | 🧩 **AI Engineer** | Agents, retrieval (RAG), evaluation and human-in-the-loop workflows |
 | 🎯 **Currently** | Shipping agentic AI for finance and governance work |
 
