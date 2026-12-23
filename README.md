@@ -42,6 +42,17 @@ I build **AI products end to end**: the models and pipelines behind them, the AP
 
 ---
 
+### 🐍 Contribution snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg" />
+    <img alt="Random contribution graph with a snake eating every commit" src="assets/snake.svg" />
+  </picture>
+</p>
+
+---
+
 ### 🚀 Featured AI projects
 
 | Project | What it does | Link | Highlight |
@@ -52,17 +63,6 @@ I build **AI products end to end**: the models and pipelines behind them, the AP
 | **MemogentAI: FiscalFlow API** | AI due-diligence backend: Excel auditor, table extraction, hybrid RAG store and LangGraph report generation, served by FastAPI. | [Repo →](https://github.com/FiscalFlowHQ/fiscalflow-api) | LangGraph multi-section report generation |
 | **buyer-analytics** | LAAM full-stack assessment: buyer-behaviour analytics dashboard (Django + React Vite). | [Repo →](https://github.com/ansab-rehman/buyer-analytics) | Django + React analytics dashboard |
 | **spelldown-helper** | Unofficial Mac helper that reads Plato's Spelldown boards through the camera and suggests words. | [Repo →](https://github.com/ansab-rehman/spelldown-helper) | SwiftUI, no network, no LLM |
-
----
-
-### 🐍 Contribution snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg" />
-    <img alt="Random contribution graph with a snake eating every commit" src="assets/snake.svg" />
-  </picture>
-</p>
 
 ---
 
