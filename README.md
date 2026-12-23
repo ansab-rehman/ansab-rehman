@@ -19,10 +19,6 @@ Specialized in **RAG**, LLM integration, prompt engineering, vector search and *
 | 🎯 **Currently** | Shipping agentic AI for finance and governance work |
 | 🧩 **Focus** | RAG, agents, evaluation and human-in-the-loop workflows |
 
----|---|
-| 🤖 **Full Stack AI Engineer** | From the LLM pipeline to the React/Tauri front end |
-| 🧩 **AI Engineer** | Agents, retrieval (RAG), evaluation and human-in-the-loop workflows |
-| 🎯 **Currently** | Shipping agentic AI for finance and governance work |
 
 ---
 
