@@ -66,22 +66,12 @@ I build **AI products end to end**: the models and pipelines behind them, the AP
 
 ---
 
-### 💬 Ask me about
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Turning_docs_into_answers-7C3AED?style=flat-square" />
-  <img src="https://img.shields.io/badge/Agent_design-F97316?style=flat-square" />
-  <img src="https://img.shields.io/badge/Excel_→_AI-10B981?style=flat-square" />
-  <img src="https://img.shields.io/badge/Shipping_AI_to_desktop-0EA5E9?style=flat-square" />
-</p>
-
----
-
 ### 📫 Let's connect
 
 <p align="center">
   <a href="https://my-portfolio-nine-lilac-t2getyqgo5.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge" /></a>
   <a href="https://instagram.com/ansabscribe"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge" /></a>
+  <a href="mailto:ansubramani@hotmail.com"><img src="https://img.shields.io/badge/Email-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 <div align="center">
