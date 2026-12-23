@@ -65,7 +65,8 @@ Specialized in **RAG**, LLM integration, prompt engineering, vector search and *
 | **MemogentAI: FiscalFlow UI** | React + Tauri desktop client: upload Excel databooks, watch the AI pipeline stream live, approve or edit at human checkpoints, export reports. | [Repo →](https://github.com/FiscalFlowHQ/fiscalflow-ui) | Live AI pipeline with human checkpoints |
 | **MemogentAI: FiscalFlow API** | AI due-diligence backend: Excel auditor, table extraction, hybrid RAG store and LangGraph report generation, served by FastAPI. | [Repo →](https://github.com/FiscalFlowHQ/fiscalflow-api) | LangGraph multi-section report generation |
 | **buyer-analytics** | LAAM full-stack assessment: buyer-behaviour analytics dashboard (Django + React Vite). | [Repo →](https://github.com/ansab-rehman/buyer-analytics) | Django + React analytics dashboard |
-| **spelldown-helper** | Unofficial Mac helper that reads Plato's Spelldown boards through the camera and suggests words. | [Repo →](https://github.com/ansab-rehman/spelldown-helper) | SwiftUI, no network, no LLM |
+| **Synora Shop** | Hosted commerce platform where a small business signs up and gets a working store: storefront, admin panel, theme store and live visual customizer. | [Repo →](https://github.com/synora-shop/synora-shop-ui) | Multi-tenant Next.js + Prisma/PostgreSQL |
+| **proto-resume-copilot** | Resume review co-pilot: drafts a rubric from a job description, then checks PDF/Word resumes against it with quoted evidence. | [Repo →](https://github.com/ansab-rehman/proto-resume-copilot) | AI assists, the human decides |
 
 ---
 
